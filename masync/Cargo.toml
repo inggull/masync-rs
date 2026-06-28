@@ -1,0 +1,13 @@
+[package]
+name = "masync"
+version = "0.1.0"
+authors = ["Junseop Weon <weonjs2129@gamil.com>"]
+edition = "2024"
+license = "Apache-2.0"
+homepage = "https://github.com/inggull/masync-rs"
+description = "A Multi-threading Asynchronous Executor"
+
+[dependencies]
+masync-macro = { path = "../masync-macro" }
+mio = { version = "1", features = ["os-poll", "net"] }
+rustls = "0.23"

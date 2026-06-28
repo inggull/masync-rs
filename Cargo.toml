@@ -1,0 +1,6 @@
+[workspace]
+members = [
+    "masync",
+    "masync-macro",
+]
+resolver = "3"
